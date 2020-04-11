@@ -6,7 +6,7 @@ Welcome to the R-Page wiki!
   * [Visual Studio Code](https://code.visualstudio.com/)
   * SAS/C AmigaOS lib/includes
   * [Python 3.7](https://www.python.org/downloads/release/python-370/)
-  * UAE ([WinUAE]())
+  * UAE ([WinUAE]() / [FS/UAE]())
 * On the AmigaOS side
   * [AmigaOS 3.0](https://www.amigaos.net/content/4/where-buy) (dev)
   * Legacy [AmigaOS 1.3](https://www.amigaforever.com/) (run)
@@ -16,6 +16,7 @@ Welcome to the R-Page wiki!
     * [6.56 Patch](http://aminet.net/package/dev/c/sc656pch)
     * [6.57 Patch](http://aminet.net/package/dev/c/sc657pch)
     * [6.58 Patch](http://aminet.net/package/dev/c/sc658pch)
+    * [SAS/C Y2K Patch](http://aminet.net/package/dev/c/SASC_Y2k_patch)
     * [Patches alternative URLs](https://www.warped.com/amiga/)
 
 ## Documentation
