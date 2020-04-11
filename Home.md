@@ -16,3 +16,10 @@ Welcome to the R-Page wiki!
     * [6.56 Patch](http://aminet.net/package/dev/c/sc656pch)
     * [6.57 Patch](http://aminet.net/package/dev/c/sc657pch)
     * [6.58 Patch](http://aminet.net/package/dev/c/sc658pch)
+
+## Documentation
+
+* SAS/C
+  * [SAS/C User's Guide, Volume 1](https://archive.org/details/sasc-650-vol1/mode/2up)
+  * [SAS/C User's Guide, Volume 2](https://archive.org/details/sasc-650-vol2/mode/2up)
+  * [Amiga SAS/C 6.5 Library Reference](https://archive.org/details/sasc-65-lib/mode/2up)
