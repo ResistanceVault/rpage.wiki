@@ -16,6 +16,7 @@ Welcome to the R-Page wiki!
     * [6.56 Patch](http://aminet.net/package/dev/c/sc656pch)
     * [6.57 Patch](http://aminet.net/package/dev/c/sc657pch)
     * [6.58 Patch](http://aminet.net/package/dev/c/sc658pch)
+    * [Patches alternative URLs](https://www.warped.com/amiga/)
 
 ## Documentation
 
