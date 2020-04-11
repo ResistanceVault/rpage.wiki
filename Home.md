@@ -11,6 +11,7 @@ Welcome to the R-Page wiki!
   * [AmigaOS 3.0](https://www.amigaos.net/content/4/where-buy) (dev)
   * Legacy [AmigaOS 1.3](https://www.amigaforever.com/) (run)
   * SAS/C Compiler
+    * [6.55 Patch](http://aminet.net/package/dev/c/sc655pch)
     * [6.56 Patch](http://aminet.net/package/dev/c/sc656pch)
     * [6.57 Patch](http://aminet.net/package/dev/c/sc657pch)
     * [6.58 Patch](http://aminet.net/package/dev/c/sc658pch)
