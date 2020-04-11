@@ -3,7 +3,7 @@ Welcome to the R-Page wiki!
 ## Requirements
 
 * On the Host side (Windows/Linux)
-  * Visual Studio Code
+  * [Visual Studio Code](https://code.visualstudio.com/)
   * SAS/C AmigaOS lib/includes
   * Python 3.7
 * On the AmigaOS side
