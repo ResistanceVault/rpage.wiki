@@ -1,4 +1,4 @@
-# Welcome to the R-Page wiki!
+![](https://raw.githubusercontent.com/ResistanceVault/rpage/master/docs/img/rpage_logo.png)
 
 ## Requirements
 
