@@ -25,3 +25,5 @@ Welcome to the R-Page wiki!
   * [SAS/C User's Guide, Volume 1](https://archive.org/details/sasc-650-vol1/mode/2up)
   * [SAS/C User's Guide, Volume 2](https://archive.org/details/sasc-650-vol2/mode/2up)
   * [Amiga SAS/C 6.5 Library Reference](https://archive.org/details/sasc-65-lib/mode/2up)
+* AmigaOS
+  * [Elowar's ADCD_2.1/Includes and Autodocs](http://amigadev.elowar.com/read/ADCD_2.1/Includes_and_Autodocs_2._guide/node000E.html)
