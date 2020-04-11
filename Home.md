@@ -1,4 +1,4 @@
-Welcome to the R-Page wiki!
+# Welcome to the R-Page wiki!
 
 ## Requirements
 
