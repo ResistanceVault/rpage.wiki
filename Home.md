@@ -28,3 +28,4 @@
 * AmigaOS
   * [Elowar's Amiga Developer CD v2.1 (OS 3.5)](http://amigadev.elowar.com/)
   * [Elowar's ADCD_2.1/Includes and Autodocs](http://amigadev.elowar.com/read/ADCD_2.1/Includes_and_Autodocs_2._guide/node000E.html)
+  * [Amiga Developer CD at Vesalia online store](https://www.vesalia.de/e_developer2.htm)
