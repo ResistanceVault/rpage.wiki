@@ -39,7 +39,7 @@ SAS/C debugger is known as **Codeprobe**.
 **Start Codeprobe from an Amigashell prompt**
 ```
 cd my_project
-cpr --startup main.exe 
+cpr -startup main.exe 
 ```
 
 **Set a breakpoint from Codeprobe prompt**<br>
