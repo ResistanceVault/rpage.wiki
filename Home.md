@@ -34,13 +34,13 @@
 
 ### SAS/C Debugger
 
-From an amigashell prompt:
+Start Codeprobe from an Amigashell prompt:
 ```
 cd my_project
 cpr --startup main.exe 
 ```
 
-then, inside the debugger:
+Set a breakpoint from Codeprobe prompt:
 ```
 b game_update 650
 ```
