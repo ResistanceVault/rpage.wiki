@@ -1,5 +1,30 @@
 ![](https://raw.githubusercontent.com/ResistanceVault/rpage/master/docs/img/rpage_logo.png)
 
+## Visual Studio Code configuration
+
+**.vscode/c_cpp_properties.json**
+
+```json
+{
+    "configurations": [
+        {
+            "name": "amiga",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "c:/dev/sasc658/sc/include/"
+            ],
+            "defines": [
+                "LATTICE"
+            ],
+            "cStandard": "c89",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "msvc-x64"
+        }
+    ],
+    "version": 4
+}
+```
+
 ## Requirements
 
 * On the Host side (Windows/Linux)
