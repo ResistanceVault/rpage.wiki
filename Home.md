@@ -4,6 +4,7 @@
 
 * On the Host side (Windows/Linux)
   * [Visual Studio Code](https://code.visualstudio.com/)
+    * [C/C++ for Visual Studio Code](https://github.com/microsoft/vscode-cpptools)
   * [SAS/C AmigaOS lib/includes](https://github.com/ResistanceVault/rpage/blob/master/.setup/sasc658-includes.zip?raw=true)
   * [Python 3.7](https://www.python.org/downloads/release/python-370/)
   * UAE ([WinUAE](http://www.winuae.net/) / [FS-UAE](https://fs-uae.net/))
