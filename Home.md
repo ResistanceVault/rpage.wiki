@@ -34,13 +34,21 @@
 
 ### SAS/C Debugger
 
-Start Codeprobe from an Amigashell prompt:
+SAS/C debugger is known as **Codeprobe**.
+
+**Start Codeprobe from an Amigashell prompt**
 ```
 cd my_project
 cpr --startup main.exe 
 ```
 
-Set a breakpoint from Codeprobe prompt:
+**Set a breakpoint from Codeprobe prompt**
+To set a brealpoint in the function `game_update` at line 650:
 ```
-b game_update 650
+break game_update 650
+```
+
+**Start the execution**
+```
+go
 ```
