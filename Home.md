@@ -2,7 +2,7 @@
 
 ## API Documentation
 
-See: [resistancevault.github.io/rpage/](https://resistancevault.github.io/rpage/)
+See: [resistancevault.github.io/rpage](https://resistancevault.github.io/rpage/)
 
 ## Visual Studio Code configuration
 
