@@ -1,5 +1,9 @@
 ![](https://raw.githubusercontent.com/ResistanceVault/rpage/master/docs/img/rpage_logo.png)
 
+## API Documentation
+
+See: [resistancevault.github.io/rpage/](https://resistancevault.github.io/rpage/)
+
 ## Visual Studio Code configuration
 
 **.vscode/c_cpp_properties.json**
