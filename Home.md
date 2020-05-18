@@ -6,30 +6,7 @@ See: [resistancevault.github.io/rpage](https://resistancevault.github.io/rpage/)
 
 ## Visual Studio Code configuration
 
-See : [[vscode-configuration]]
-
-**.vscode/c_cpp_properties.json**
-
-```json
-{
-    "configurations": [
-        {
-            "name": "amiga",
-            "includePath": [
-                "${workspaceFolder}/**",
-                "c:/dev/sasc658/sc/include/"
-            ],
-            "defines": [
-                "LATTICE"
-            ],
-            "cStandard": "c89",
-            "cppStandard": "c++17",
-            "intelliSenseMode": "msvc-x64"
-        }
-    ],
-    "version": 4
-}
-```
+* See : [[vscode-configuration]]
 
 ## Requirements
 
@@ -64,26 +41,5 @@ See : [[vscode-configuration]]
 
 ## Debugging
 
-See : [[debugging-on-amigaos]]
-See : [[winuae-dma-debugging]]
-
-### SAS/C Debugger
-
-SAS/C debugger is known as **Codeprobe**.
-
-**Start Codeprobe from an Amigashell prompt**
-```
-cd my_project
-cpr -startup main.exe 
-```
-
-**Set a breakpoint from Codeprobe prompt**<br>
-To set a brealpoint in the function `game_update` at line 650:
-```
-break game_update 650
-```
-
-**Start the execution**
-```
-go
-```
+* See : [[debugging-on-amigaos]]
+* See : [[winuae-dma-debugging]]
