@@ -6,6 +6,8 @@ See: [resistancevault.github.io/rpage](https://resistancevault.github.io/rpage/)
 
 ## Visual Studio Code configuration
 
+See : [[vscode-configuration]]
+
 **.vscode/c_cpp_properties.json**
 
 ```json
@@ -61,6 +63,9 @@ See: [resistancevault.github.io/rpage](https://resistancevault.github.io/rpage/)
   * [Amiga Developer CD at Vesalia online store](https://www.vesalia.de/e_developer2.htm)
 
 ## Debugging
+
+See : [[debugging-on-amigaos]]
+See : [[winuae-dma-debugging]]
 
 ### SAS/C Debugger
 
