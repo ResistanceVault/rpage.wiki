@@ -1,8 +1,10 @@
-#### Pour activer le DMA Debugger :
-- lancer WinUAE
-- charger/lancer le programme à analyser
-- Shift F12
-- entrer 'v -4' (sans les guillemets). Les options vont de 1 (qui n'affiche rien?) à 4 qui occupe quasiment tout l'écran
+# DMA debugging under WinUAE
+
+#### How to enable the DMA Debugger ?
+- start WinUAE
+- start the program you need to profile/debug
+- Press `Shift F12`
+- In the debugguer prompt, type `v -4`. The option range from 1 (nothing shows up?) to 4 where the debug display covers almost the entire screen
 - entrer 'g' pour relancer le CPU
 - Enjoy!
 
