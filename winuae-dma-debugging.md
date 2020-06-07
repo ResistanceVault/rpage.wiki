@@ -5,7 +5,7 @@
 - start the program you need to profile/debug
 - Press `Shift F12`
 - In the debugguer prompt, type `v -4`. The option range from 1 (nothing shows up?) to 4 where the debug display covers almost the entire screen
-- entrer 'g' pour relancer le CPU
+- Enter `g` or `go` to restart the CPU
 - Enjoy!
 
 The debugger displays each DMA/CPU cylce line by line, reading from left to right.
