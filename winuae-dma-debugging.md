@@ -11,7 +11,7 @@
 Le debugger affiche chaque cylce DMA/CPU ligne par ligne, à lire de gauche à droite.
 Les codes couleurs [(tirés du source de WinUAE)](https://github.com/tonioni/WinUAE/blob/master/debug.cpp) sont les suivants :
 
-![](http://www.astrofra.com/posts/misc/2014-11-15_080259.jpg)
+![](https://raw.githubusercontent.com/ResistanceVault/rpage/master/docs/img/winuae-dma-debug.jpg)
 
 La façon dont sont attribuées les priorités entre les differents chips et le 68000 est très bien détaillée ici :
 
