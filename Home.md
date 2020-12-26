@@ -30,6 +30,9 @@ See: [resistancevault.github.io/rpage](https://resistancevault.github.io/rpage/)
 
 ## Documentation
 
+* File formats
+  * [Image file format]
+
 * SAS/C
   * [SAS/C User's Guide, Volume 1](https://archive.org/details/sasc-650-vol1/mode/2up)
   * [SAS/C User's Guide, Volume 2](https://archive.org/details/sasc-650-vol2/mode/2up)
